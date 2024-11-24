@@ -21,7 +21,7 @@
 
 ## 聯絡方式
 如果您對於此隱私權政策或我們的服務有任何疑問，歡迎透過以下方式與我們聯繫：  
-電子郵件：**[[example@email.com](mailto:bestian@email.com)]**
+電子郵件：**[[bestian@gmail.com](mailto:bestian@email.com)]**
 
 ---
 
